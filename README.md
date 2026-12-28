@@ -26,9 +26,7 @@ AI-Assisted Sketch Refinement and Downstream Creativity Judgments."
 - Input: nine in-context examples (text descriptions with expert ratings),
   and the target sketch with its text description
 - Runs: three independent runs per sketch and dimension
-
-The configuration follows Edwards et al. (2026), Journal of Mechanical
-Design, 148(7), 071704.
+- The configuration follows Edwards et al. (2026), Journal of Mechanical Design, 148(7), 071704.
 
 ## Data source
 
